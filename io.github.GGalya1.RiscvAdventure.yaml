@@ -17,7 +17,7 @@ modules:
     only-arches:
       - x86_64
     build-commands:
-      - install -Dm755 StandaloneLinux64 /app/bin/riscv-adventure
+      - install -Dm755 StandaloneLinux64.x86_64 /app/bin/riscv-adventure
       - cp -r StandaloneLinux64_Data /app/bin/riscv-adventure_Data
       - install -Dm755 UnityPlayer.so /app/bin/UnityPlayer.so
       - install -Dm755 libdecor-0.so.0 /app/bin/libdecor-0.so.0
@@ -27,14 +27,14 @@ modules:
       - install -Dm644 io.github.GGalya1.RiscvAdventure.metainfo.xml /app/share/metainfo/io.github.GGalya1.RiscvAdventure.metainfo.xml
     sources:
       - type: archive
-        url: https://github.com/GGalya1/RiscvAdventure/releases/download/v0.8.6.1/RiscvAdventure.Linux.Build.v0.8.6.1.tar.gz
-        sha256: 7e25df9022b9bfd5c745d1a45df44a6f0d9b1e2aba430766e1d0a8e10d1d3e94
+        url: https://github.com/GGalya1/RiscvAdventure/releases/download/v0.8.6.7/RiscvAdventure.Linux.Build.v0.8.6.7.tar.gz
+        sha256: b496a8de3f5131abb1f40f5778cdb756ccccd10af1af338fc7731690b0182845
       - type: file
-        url: https://raw.githubusercontent.com/GGalya1/RiscvAdventure/main/flathub/io.github.GGalya1.RiscvAdventure.desktop
-        sha256: 4d01ae3d965b151775f5bdbef16752042128fad17679367f9551c7db2e4a2faa
+        url: https://raw.githubusercontent.com/GGalya1/RiscvAdventure/c4871b6b0efa2ea7d8544a2c1fa4082c9c7a2e06/flathub/io.github.GGalya1.RiscvAdventure.desktop
+        sha256: 5c1d51fe269a799e2ce54ce20be9c51394d33ac7d293855c14ccbb4da9b824e9
       - type: file
-        url: https://raw.githubusercontent.com/GGalya1/RiscvAdventure/main/flathub/io.github.GGalya1.RiscvAdventure.metainfo.xml
-        sha256: bbc0af38adbbbfcbffada7720109d569ee7602d788794d9364fd6204ba3fcdc8
+        url: https://raw.githubusercontent.com/GGalya1/RiscvAdventure/c4871b6b0efa2ea7d8544a2c1fa4082c9c7a2e06/flathub/io.github.GGalya1.RiscvAdventure.metainfo.xml
+        sha256: 9f40e5d80b570f6dd43da12697e62f0e4632691ed6f5d74228d4dbf9cfa62daa
       - type: file
-        url: https://raw.githubusercontent.com/GGalya1/RiscvAdventure/main/flathub/io.github.GGalya1.RiscvAdventure.png
-        sha256: 5440f3142468f2bc1b26a3d5ca1d5dd0cab364b1140af318ce31f90649df319a
+        url: https://raw.githubusercontent.com/GGalya1/RiscvAdventure/c4871b6b0efa2ea7d8544a2c1fa4082c9c7a2e06/flathub/io.github.GGalya1.RiscvAdventure.png
+        sha256: 6480ba913ff26a6685acaab807161ccb94106ff68f8595ddfd13a253fd93531a
